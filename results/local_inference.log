@@ -1,0 +1,20 @@
+{
+  "count": 100,
+  "mean_ms": 0.01010300125926733,
+  "median_ms": 0.009800074622035027,
+  "p95_ms": 0.011005083797499537,
+  "max_ms": 0.023099943064153194,
+  "serial_throughput_per_s": 98980.48850411804,
+  "prediction": 7,
+  "all_predictions_identical": true,
+  "confidence": 0.9999289512634277,
+  "model_sha256": "835719424f50cdab08a2e518fc6c8afb19413892e601f2c718ceb8f592cab265",
+  "warmup": 10
+}
+C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.

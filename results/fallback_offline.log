@@ -1,0 +1,18 @@
+{
+  "prediction": 7,
+  "confidence": 0.9999289512634277,
+  "server_latency_ms": 0.13539998326450586,
+  "source": "edge_fallback",
+  "attempts": 2,
+  "total_ms": 4527.48279995285
+}
+WARNING: Cloud attempt 1/2 failed: HTTPConnectionPool(host='127.0.0.1', port=63358): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=63358) at 0x226a0b756a0>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.25)'))
+WARNING: Cloud attempt 2/2 failed: HTTPConnectionPool(host='127.0.0.1', port=63358): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=63358) at 0x226a0b4a990>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.25)'))
+WARNING: Cloud unavailable; selecting local TFLite fallback (cold model load included)
+C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.

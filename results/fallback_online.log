@@ -1,0 +1,11 @@
+{
+  "prediction": 7,
+  "confidence": 0.9999289512634277,
+  "server_latency_ms": 0.06469991058111191,
+  "raw_float32_bytes": 3136,
+  "source": "cloud",
+  "attempts": 1,
+  "request_ms": 2.073399955406785,
+  "total_ms": 5.4799000499770045
+}
+INFO: Cloud inference succeeded on attempt 1

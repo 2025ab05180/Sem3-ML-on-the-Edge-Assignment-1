@@ -1,0 +1,47 @@
+...................................                                      [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:37
+  C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\starlette\testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+tests/test_lab.py::test_model_formats_and_predictions
+  C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+  C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_model_formats_and_predictions
+  C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+tests/test_lab.py::test_model_formats_and_predictions
+  C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+tests/test_lab.py::test_model_formats_and_predictions
+tests/test_lab.py::test_health_and_valid_request
+tests/test_lab.py::test_concurrent_different_images_have_no_tensor_race
+tests/test_lab.py::test_fallback_retries_and_logs[error0]
+tests/test_lab.py::test_fallback_retries_and_logs[error1]
+  C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+      TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+      See the [migration guide](https://ai.google.dev/edge/litert/migration)
+      for details.
+      
+    warnings.warn(_INTERPRETER_DELETION_WARNING)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\results\tests.xml -
+35 passed, 20 warnings in 5.06s

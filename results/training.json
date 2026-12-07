@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-11-20T09:55:46.534228+00:00",
+  "seed": 42,
+  "parameters": 50618,
+  "training_samples": 54000,
+  "validation_samples": 6000,
+  "test_samples": 10000,
+  "epochs": 5,
+  "batch_size": 64,
+  "test_accuracy": 0.9760000109672546,
+  "test_loss": 0.07634357362985611,
+  "training_seconds": 14.085070200031623,
+  "sample_label": 7,
+  "history": {
+    "accuracy": [
+      0.9046111106872559,
+      0.9581666588783264,
+      0.9680740833282471,
+      0.9746296405792236,
+      0.9794629812240601
+    ],
+    "loss": [
+      0.3308948874473572,
+      0.13984693586826324,
+      0.10527049005031586,
+      0.08324819803237915,
+      0.06744438409805298
+    ],
+    "val_accuracy": [
+      0.9633333086967468,
+      0.9703333377838135,
+      0.9748333096504211,
+      0.9781666398048401,
+      0.9791666865348816
+    ],
+    "val_loss": [
+      0.13241030275821686,
+      0.10244417190551758,
+      0.08735567331314087,
+      0.07646078616380692,
+      0.07275041937828064
+    ]
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "physical_cores": 14,
+    "logical_cores": 20,
+    "ram_gib": 63.69209289550781,
+    "tensorflow_intra_threads": 2,
+    "tensorflow_inter_threads": 1,
+    "tflite_threads": 1,
+    "device": "Laptop/desktop CPU; no physical edge board; localhost cloud simulation",
+    "packages": {
+      "tensorflow": "2.20.0",
+      "keras": "3.15.1",
+      "numpy": "2.2.6",
+      "fastapi": "0.115.12",
+      "uvicorn": "0.34.2",
+      "requests": "2.32.3",
+      "httpx": "0.28.1"
+    }
+  }
+}

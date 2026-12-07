@@ -1,0 +1,17 @@
+Metric                                    Edge       Cloud RTT
+mean_ms                                 0.0099          1.8037
+median_ms                               0.0096          1.5469
+p95_ms                                  0.0113          3.1632
+max_ms                                  0.0121          4.0943
+serial_throughput_per_s            101522.8255        554.4076
+Server compute mean: 0.0467 ms
+Edge speedup: 183.12x
+JSON upload: 5687 bytes/request
+30 FPS: 166.61 KiB/s
+C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.

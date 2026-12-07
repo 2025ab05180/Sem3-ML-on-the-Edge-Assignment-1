@@ -1,0 +1,81 @@
+{
+  "first_1000_keras_accuracy": 0.978,
+  "test_selection": "Official MNIST test order, identical images for all variants",
+  "models": {
+    "fp32": {
+      "test_images": 10000,
+      "correct": 9760,
+      "accuracy": 0.976,
+      "first_1000_correct": 978,
+      "first_1000_accuracy": 0.978,
+      "first_1000_latency": {
+        "count": 1000,
+        "mean_ms": 0.014208799693733454,
+        "median_ms": 0.013399985618889332,
+        "p95_ms": 0.016000005416572094,
+        "max_ms": 0.12609991244971752,
+        "serial_throughput_per_s": 70378.92162284706
+      },
+      "latency": {
+        "count": 10000,
+        "mean_ms": 0.01410489990375936,
+        "median_ms": 0.013499986380338669,
+        "p95_ms": 0.017000013031065464,
+        "max_ms": 0.18799991812556982,
+        "serial_throughput_per_s": 70897.34821396864
+      },
+      "bytes": 205904,
+      "sha256": "3b715b2b2e7a52b757f7775387f6398588601f41319c91a3571b0965f9599ba3"
+    },
+    "dynamic": {
+      "test_images": 10000,
+      "correct": 9761,
+      "accuracy": 0.9761,
+      "first_1000_correct": 979,
+      "first_1000_accuracy": 0.979,
+      "first_1000_latency": {
+        "count": 1000,
+        "mean_ms": 0.01082460058387369,
+        "median_ms": 0.010699965059757233,
+        "p95_ms": 0.011399970389902592,
+        "max_ms": 0.10159995872527361,
+        "serial_throughput_per_s": 92382.16156352073
+      },
+      "latency": {
+        "count": 10000,
+        "mean_ms": 0.011933480075094849,
+        "median_ms": 0.011500087566673756,
+        "p95_ms": 0.015500001609325409,
+        "max_ms": 0.2258999738842249,
+        "serial_throughput_per_s": 83797.85223649874
+      },
+      "bytes": 55680,
+      "sha256": "835719424f50cdab08a2e518fc6c8afb19413892e601f2c718ceb8f592cab265"
+    },
+    "int8": {
+      "test_images": 10000,
+      "correct": 9759,
+      "accuracy": 0.9759,
+      "first_1000_correct": 980,
+      "first_1000_accuracy": 0.98,
+      "first_1000_latency": {
+        "count": 1000,
+        "mean_ms": 0.027528100297786295,
+        "median_ms": 0.025099958293139935,
+        "p95_ms": 0.040599959902465343,
+        "max_ms": 0.08870009332895279,
+        "serial_throughput_per_s": 36326.51687484647
+      },
+      "latency": {
+        "count": 10000,
+        "mean_ms": 0.030420700134709478,
+        "median_ms": 0.025399960577487946,
+        "p95_ms": 0.048105017049238016,
+        "max_ms": 0.6218999624252319,
+        "serial_throughput_per_s": 32872.353219083794
+      },
+      "bytes": 56024,
+      "sha256": "57e79955366fbe97667cf6cf61f77404e37e3e8de3dc265769fdd1d6a6443283"
+    }
+  }
+}

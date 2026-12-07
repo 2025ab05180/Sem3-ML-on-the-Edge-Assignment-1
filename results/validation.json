@@ -1,0 +1,4 @@
+{
+  "pytest_exit_code": 0,
+  "command": "python -m pytest -q"
+}

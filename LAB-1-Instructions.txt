@@ -1,0 +1,17 @@
+Dear All,
+
+Please find attached Lab Assignment 1 for Module 1 – Foundations of Edge A for 5 Marks
+
+Based on the concepts covered during the Webinar and Contact Session, you are expected to complete the experiment by following the four stages:
+
+Build → Convert → Deploy → Compare  and answer the Sections 5.Record Your Results, 6. Reflection Questions and 7. Extensions for Advanced Students  as per the attachment 
+
+The primary objective is to understand the fundamental concepts of Edge AI and Cloud AI through practical implementation and comparison, focusing on the following aspects:
+
+Latency – Response time and processing delays.
+
+Bandwidth – Data transfer requirements.
+
+Privacy – Advantages of processing data locally.
+
+Lab Assignment 1 : https://taxila-aws.bits-pilani.ac.in/pluginfile.php/1673719/mod_assign/intro/Lab_Experiment_1_Foundations_of_EdgeAI.docx

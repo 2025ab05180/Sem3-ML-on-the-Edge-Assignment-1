@@ -1,0 +1,67 @@
+{
+  "keras_bytes": 637645,
+  "savedmodel_bytes": 454390,
+  "calibration_images": 200,
+  "calibration_source": "First 200 training images; no test images used for calibration",
+  "models": {
+    "fp32": {
+      "filename": "model_fp32.tflite",
+      "bytes": 205904,
+      "sha256": "3b715b2b2e7a52b757f7775387f6398588601f41319c91a3571b0965f9599ba3",
+      "input_dtype": "float32",
+      "output_dtype": "float32",
+      "input_quantization": [
+        0.0,
+        0
+      ],
+      "output_quantization": [
+        0.0,
+        0
+      ],
+      "tensor_dtypes": [
+        "float32",
+        "int32"
+      ]
+    },
+    "dynamic": {
+      "filename": "model.tflite",
+      "bytes": 55680,
+      "sha256": "835719424f50cdab08a2e518fc6c8afb19413892e601f2c718ceb8f592cab265",
+      "input_dtype": "float32",
+      "output_dtype": "float32",
+      "input_quantization": [
+        0.0,
+        0
+      ],
+      "output_quantization": [
+        0.0,
+        0
+      ],
+      "tensor_dtypes": [
+        "float32",
+        "int32",
+        "int8"
+      ]
+    },
+    "int8": {
+      "filename": "model_int8.tflite",
+      "bytes": 56024,
+      "sha256": "57e79955366fbe97667cf6cf61f77404e37e3e8de3dc265769fdd1d6a6443283",
+      "input_dtype": "uint8",
+      "output_dtype": "uint8",
+      "input_quantization": [
+        0.003921568859368563,
+        0
+      ],
+      "output_quantization": [
+        0.00390625,
+        0
+      ],
+      "tensor_dtypes": [
+        "int32",
+        "int8",
+        "uint8"
+      ]
+    }
+  }
+}

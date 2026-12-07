@@ -1,0 +1,8 @@
+{
+  "prediction": 7,
+  "confidence": 0.9999289512634277,
+  "server_latency_ms": 0.13539998326450586,
+  "source": "edge_fallback",
+  "attempts": 2,
+  "total_ms": 4527.48279995285
+}

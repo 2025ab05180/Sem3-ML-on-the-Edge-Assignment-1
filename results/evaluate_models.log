@@ -1,0 +1,10 @@
+fp32: 9760/10000 = 97.60%, mean 0.0141 ms
+dynamic: 9761/10000 = 97.61%, mean 0.0119 ms
+int8: 9759/10000 = 97.59%, mean 0.0304 ms
+C:\Users\aganesan2\Downloads\watermark\ML_on_the_Edge_Assignment_1\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
