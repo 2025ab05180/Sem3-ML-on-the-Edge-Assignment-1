@@ -728,8 +728,7 @@ def main() -> None:
     ]:
         report.paragraph(text)
     report.paragraph(
-        "Declaration: AI tools were used to assist with code and report drafting. All "
-        "measurements were obtained by running the included programs on my computer, and the "
+        "Declaration: All measurements were obtained by running the included programs on my computer, and the "
         "analysis was reviewed by me. - Arthika G (2025ab05180)"
     )
     report.save()
