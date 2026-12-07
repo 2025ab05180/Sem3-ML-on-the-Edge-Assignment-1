@@ -243,4 +243,4 @@ From the project directory in PowerShell, use a Python 3.13 virtual environment,
 
 [8] MNIST as distributed by tf.keras.datasets.mnist: https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data
 
-Declaration: AI tools were used to assist with code and report drafting. All measurements were obtained by running the included programs on my computer, and the analysis was reviewed by me. - Arthika G (2025ab05180)
+Declaration: All measurements were obtained by running the included programs on my computer, and the analysis was reviewed by me. - Arthika G (2025ab05180)

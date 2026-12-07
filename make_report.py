@@ -753,6 +753,7 @@ def main() -> None:
             if p.is_file() and p.name not in {"manifest.json", "make_report.log"}
         ],
         *SUBMISSION.glob("Lab_1_Report.*"),
+        *SUBMISSION.glob("Lab_Experiment_1_Foundations_of_EdgeAI_*.docx"),
     ]
     if any(not p.is_file() for p in included):
         raise FileNotFoundError(
